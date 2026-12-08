@@ -1,0 +1,6 @@
+{
+  "displayName": "PreinstallApp",
+  "installExperience": "system",
+  "assignmentIntent": "required",
+  "publisher": "Contoso"
+}
